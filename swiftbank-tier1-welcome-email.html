@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swiftbank Tier 1 Welcome Email</title>
+  <style>
+    :root {
+      --black: #030302;
+      --gold: #bfa244;
+      --panel: #f4d8a0;
+      --sand: #e4dfd6;
+      --footer: #292929;
+      --text: #070707;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f1f1f1;
+      color: var(--text);
+      font-family: "Poppins", "Montserrat", "Aptos", Arial, sans-serif;
+      line-height: 1.35;
+    }
+
+    .email {
+      width: min(100%, 416px);
+      margin: 0 auto;
+      background: #fff;
+      overflow: hidden;
+    }
+
+    .top {
+      padding: 29px 32px 0;
+      background: #fff;
+    }
+
+    .brand {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 45px;
+      font-weight: 800;
+      font-size: 13px;
+      line-height: 0.9;
+      letter-spacing: 0;
+    }
+
+    .brand-mark {
+      width: 30px;
+      height: 35px;
+      border-radius: 50%;
+      transform: rotate(-26deg);
+      background: repeating-linear-gradient(
+        90deg,
+        var(--gold) 0 4px,
+        transparent 4px 8px
+      );
+    }
+
+    .brand-text {
+      width: 74px;
+      text-transform: lowercase;
+    }
+
+    .headline {
+      margin: 0 0 25px;
+      font-size: 37px;
+      line-height: 1.08;
+      font-weight: 400;
+      letter-spacing: 0;
+    }
+
+    .headline strong {
+      display: block;
+      font-weight: 900;
+    }
+
+    .rule {
+      width: 116px;
+      height: 1px;
+      margin: 0 0 36px;
+      background: #070707;
+    }
+
+    .hero-people {
+      display: block;
+      width: calc(100% + 64px);
+      max-width: none;
+      height: auto;
+      margin-left: -32px;
+    }
+
+    .welcome-card {
+      margin: -26px 33px 0;
+      padding: 28px 34px 26px;
+      position: relative;
+      z-index: 1;
+      background: var(--panel);
+      border-radius: 17px 17px 0 0;
+      font-size: 15px;
+    }
+
+    .welcome-card h2 {
+      margin: 0 0 28px;
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .welcome-card p {
+      margin: 0 0 26px;
+    }
+
+    .welcome-card ul {
+      margin: 0 0 26px;
+      padding-left: 13px;
+    }
+
+    .welcome-card li {
+      margin-bottom: 22px;
+    }
+
+    .details {
+      margin: 0;
+      padding: 30px 47px 33px;
+      background: var(--black);
+      color: #fff;
+      border-radius: 0 0 15px 15px;
+      font-size: 15px;
+    }
+
+    .details h2 {
+      margin: 0 0 28px;
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .details p {
+      margin: 0 0 25px;
+    }
+
+    .details .note {
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    .shopping-next {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .next-copy {
+      padding: 29px 31px 54px;
+      font-size: 15px;
+    }
+
+    .next-copy p {
+      margin: 0 0 25px;
+    }
+
+    .highlight {
+      display: inline;
+      padding: 1px 5px 2px;
+      border-radius: 4px;
+      background: var(--gold);
+      color: #050505;
+      font-weight: 800;
+      line-height: 1.3;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+
+    .feedback {
+      margin: 0 1px 41px;
+      padding: 18px 20px;
+      border-radius: 13px;
+      background: var(--sand);
+      display: grid;
+      grid-template-columns: 161px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .feedback img {
+      display: block;
+      width: 161px;
+      height: 203px;
+      object-fit: cover;
+      border-radius: 13px;
+    }
+
+    .feedback h2 {
+      margin: 0 0 10px;
+      font-size: 30px;
+      line-height: 1.02;
+      font-weight: 900;
+    }
+
+    .feedback p {
+      margin: 0 0 10px;
+      font-size: 22px;
+      line-height: 1.08;
+      font-weight: 700;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 3px 8px 4px;
+      border-radius: 4px;
+      background: var(--gold);
+      color: #050505;
+      text-decoration: none;
+      font-size: 12px;
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .support-card {
+      margin: 0 28px 45px;
+      padding: 20px 12px 17px 22px;
+      border-radius: 10px;
+      background: #fff8ef;
+      display: grid;
+      grid-template-columns: 1fr 136px;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .support-card p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.12;
+      font-weight: 700;
+    }
+
+    .support-card img {
+      display: block;
+      width: 134px;
+      height: auto;
+    }
+
+    .closing {
+      padding: 0 38px 43px;
+      text-align: center;
+      font-style: italic;
+      font-size: 22px;
+      line-height: 1.18;
+      font-weight: 600;
+    }
+
+    .pattern {
+      display: block;
+      width: 100%;
+      height: 28px;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .footer {
+      padding: 23px 24px 25px;
+      background: var(--footer);
+      color: #fff;
+      text-align: center;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    @media (max-width: 390px) {
+      .headline {
+        font-size: 34px;
+      }
+
+      .welcome-card {
+        margin-inline: 24px;
+        padding-inline: 28px;
+      }
+
+      .details {
+        padding-inline: 34px;
+      }
+
+      .feedback {
+        grid-template-columns: 145px 1fr;
+        gap: 16px;
+        padding-inline: 16px;
+      }
+
+      .feedback img {
+        width: 145px;
+        height: 183px;
+      }
+
+      .feedback h2 {
+        font-size: 27px;
+      }
+
+      .feedback p {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="email" role="article" aria-label="Swiftbank Tier 1 welcome email">
+    <section class="top">
+      <div class="brand" aria-label="The Alternative Bank">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">the<br>alternative<br>bank</span>
+      </div>
+
+      <h1 class="headline">Welcome to <strong>swift banking!</strong></h1>
+      <div class="rule" aria-hidden="true"></div>
+
+      <img class="hero-people" src="swiftbank-tier1-assets/hero-people.png" alt="Swift banking customer using a phone beside a group of people">
+    </section>
+
+    <section class="welcome-card">
+      <h2>Dear [First Name],</h2>
+      <p><strong>Welcome to the Alternative,</strong> where banking is faster, smarter, and built around you.</p>
+      <p>Here are a few things to note about your account:</p>
+      <ul>
+        <li>To keep your account open, please deposit some money in it within the next 30 days.</li>
+        <li>You can send and receive up to <strong>N50,000 per transaction</strong>, with a maximum account balance of <strong>N300,000.</strong> Want higher limits and additional benefits? Upgrade your account at your convenience.</li>
+      </ul>
+      <p>Please call us on <strong>02017000555</strong> to know</p>
+    </section>
+
+    <section class="details">
+      <h2>To begin, your Swift Account details are:</h2>
+      <p>Account Name -<br>Account Number - XXXXXXXXXX<br>Billing Account Number - XXXXXXXXXX (for<br>your transaction charges only).</p>
+      <p class="note">You can read more about why this account is only for your transaction charges <span class="highlight">here.</span></p>
+      <p>Account Type -<br>Currency -</p>
+    </section>
+
+    <img class="shopping-next" src="swiftbank-tier1-assets/shopping-next.png" alt="Phone payment beside a shopping bag">
+
+    <section class="next-copy">
+      <p><span class="highlight">Download the AltBank app</span> to track your spending, make payments, and manage your account anytime, anywhere.</p>
+      <p><span class="highlight">Request for your AltCard</span> so you can shop, spend, and stay in control, easily. And we will bring it to your doorstep.</p>
+      <p><span class="highlight">Buy a new phone on AltMobile</span> today and pay later at the most affordable prices.</p>
+      <p><span class="highlight">Download and sign up on AltInvest</span> for opportunities to grow your wealth.</p>
+    </section>
+
+    <section class="feedback">
+      <img src="swiftbank-tier1-assets/feedback-portrait.png" alt="Smiling onboarding representative portrait">
+      <div>
+        <h2>We'd love your feedback!</h2>
+        <p>Tell us about your onboarding experience.</p>
+        <a class="button" href="#">CLICK HERE</a>
+      </div>
+    </section>
+
+    <section class="support-card">
+      <p>If you have any requests, you can log and track them on the <span class="highlight">Customer Portal.</span></p>
+      <img src="swiftbank-tier1-assets/help-bubbles.png" alt="Hands holding question bubbles">
+    </section>
+
+    <section class="closing">Here’s to new beginnings<br>and shared success.</section>
+
+    <img class="pattern" src="swiftbank-tier1-assets/bottom-pattern.png" alt="">
+
+    <footer class="footer">
+      Your Partner,<br>
+      The Alternative Bank
+    </footer>
+  </main>
+</body>
+</html>
